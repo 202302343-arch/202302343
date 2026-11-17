@@ -17,3 +17,5 @@
 .title-blur{display:inline-block;position:relative}
 .title-blur-soft{filter:blur(clamp(1.5px,.24vw,4px))}
 .title-blur-strong{filter:blur(clamp(3px,.5vw,8px))}
+
+.detail-images video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#000}
